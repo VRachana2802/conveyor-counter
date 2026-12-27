@@ -1,0 +1,8 @@
+data/
+models/*
+experiments/
+uploads/
+runs.db
+node_modules/
+__pycache__/
+.venv/

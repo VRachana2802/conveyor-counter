@@ -1,0 +1,11 @@
+rfdetr[train]
+supervision>=0.25,<0.30
+opencv-python-headless
+pycocotools
+fastapi
+uvicorn
+python-multipart
+sqlalchemy>=2
+psycopg[binary]
+pytest
+httpx

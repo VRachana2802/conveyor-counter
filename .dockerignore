@@ -1,0 +1,6 @@
+data
+models
+experiments
+.venv
+frontend/node_modules
+.git

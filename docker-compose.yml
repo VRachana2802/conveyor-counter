@@ -1,0 +1,19 @@
+services:
+  db:
+    image: postgres:17
+    environment: { POSTGRES_PASSWORD: localdev, POSTGRES_DB: counter }
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U postgres"], interval: 5s, retries: 10 }
+  backend:
+    build: .
+    environment:
+      DATABASE_URL: postgresql+psycopg://postgres:localdev@db/counter
+      LINE: "0.5"
+      AXIS: x
+    volumes: [./models:/app/models:ro]
+    depends_on: { db: { condition: service_healthy } }
+  frontend:
+    build: ./frontend
+    ports: ["127.0.0.1:8080:80"]
+    depends_on: [backend]
+volumes: { pgdata: {} }

@@ -1,0 +1,6 @@
+body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: #e9ecef; color: #1d2730; }
+main { max-width: 42rem; margin: auto; padding: 1.5rem; }
+h1 { border-bottom: 10px solid; border-image: repeating-linear-gradient(135deg, #f2b705 0 12px, #1d2730 12px 24px) 10; padding-bottom: .5rem; }
+ul { list-style: none; padding: 0; }
+li { display: flex; gap: 1rem; align-items: center; background: #fff; padding: 1rem; margin-bottom: .5rem; overflow-wrap: anywhere; }
+strong { font-size: 2.5rem; min-width: 4rem; text-align: right; font-variant-numeric: tabular-nums; }
